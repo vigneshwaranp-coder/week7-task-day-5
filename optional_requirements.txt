@@ -1,0 +1,5 @@
+sentence-transformers
+ragas
+openai
+datasets
+langchain-openai

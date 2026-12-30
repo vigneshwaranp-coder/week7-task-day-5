@@ -1,0 +1,3 @@
+Experiment,Source Hit@5,Faithfulness_local_proxy,AnswerRelevancy_local_proxy,ContextPrecision_local_proxy,ContextRecall_local_proxy,MeanLatency_ms
+Before: vector only,1.0,1.0,0.7387031024531024,0.18,1.0,3.6542199999530567
+After: hybrid RRF + reranker,1.0,1.0,0.7341576479076479,0.18,1.0,5.193885000016962
