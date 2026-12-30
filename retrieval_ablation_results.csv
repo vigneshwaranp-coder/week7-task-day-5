@@ -1,0 +1,5 @@
+Configuration,Hit@5,Latency_ms_mean,reranker_mode
+Vector only - no reranker,1.0,3.56288000002678,local_fallback
+Hybrid RRF - no reranker,1.0,3.77652000006492,local_fallback
+Vector + reranker,1.0,4.470869999840943,local_overlap_fallback
+Hybrid RRF + reranker,1.0,4.533929999979591,local_overlap_fallback

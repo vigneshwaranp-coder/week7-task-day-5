@@ -1,0 +1,552 @@
+[
+  {
+    "file": "hr_leave_policy_2026.pdf",
+    "doc_type": "pdf",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Casual Leave",
+    "title": "Hr Leave Policy 2026",
+    "sha256": "f820001ac522dad19300a0b744bceb664d5fbd4fca1c6114b5c383b6627d09bc"
+  },
+  {
+    "file": "hr_sick_leave_2026.docx",
+    "doc_type": "docx",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Sick Leave",
+    "title": "Hr Sick Leave 2026",
+    "sha256": "df018d98e93d63f5a2c3dfd14c1091f4ba9cb76583ae96d48e018ce0a7c7b292"
+  },
+  {
+    "file": "hr_annual_leave_2026.pdf",
+    "doc_type": "pdf",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Annual Leave",
+    "title": "Hr Annual Leave 2026",
+    "sha256": "00ca788b3526f9b5c66975250dd13dc4884a15044d0a722bc83e9ae663ac2072"
+  },
+  {
+    "file": "hr_notice_period_2026.docx",
+    "doc_type": "docx",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Notice Period",
+    "title": "Hr Notice Period 2026",
+    "sha256": "ba305cf8d9fd0229347bc3b346dac686f3ae71cde4077f1c537f64337cf9f4c2"
+  },
+  {
+    "file": "hr_remote_work_2026.pdf",
+    "doc_type": "pdf",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Remote Work",
+    "title": "Hr Remote Work 2026",
+    "sha256": "0980fa5694eeb18a0b5e617d39ee43d4e7c6bcd927a263ec4b9d0b11fe9f85c5"
+  },
+  {
+    "file": "hr_attendance_2026.docx",
+    "doc_type": "docx",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Attendance",
+    "title": "Hr Attendance 2026",
+    "sha256": "416fdb551383773e67665ddbe5fd8b21be7d25cb3e246be5d80511d285d9cbe5"
+  },
+  {
+    "file": "hr_onboarding_2026.pdf",
+    "doc_type": "pdf",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Onboarding",
+    "title": "Hr Onboarding 2026",
+    "sha256": "546a58f46f329371558af1bd995bd49ba3c47c40be9bab4f972e6dfcfcbde52b"
+  },
+  {
+    "file": "hr_probation_2026.docx",
+    "doc_type": "docx",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Probation",
+    "title": "Hr Probation 2026",
+    "sha256": "c004456bfd61399fee6a8e87f8689db20302e62fb790a3a466f49dc02e42aa9b"
+  },
+  {
+    "file": "hr_holiday_2026.pdf",
+    "doc_type": "pdf",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "public",
+    "section": "Holidays",
+    "title": "Hr Holiday 2026",
+    "sha256": "132de0d1dc4cb3a08da27eb486173dba33d646f5680864332c56c77edeabfb37"
+  },
+  {
+    "file": "hr_remote_2022_archive.docx",
+    "doc_type": "docx",
+    "department": "HR",
+    "year": 2022,
+    "confidentiality": "internal",
+    "section": "Archived Remote Work",
+    "title": "Hr Remote 2022 Archive",
+    "sha256": "0fbe8e28182834f66205102b9806aa17acf54cbe7e74c4d034da058706ee8178"
+  },
+  {
+    "file": "finance_expenses_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Expense Claims",
+    "title": "Finance Expenses 2026",
+    "sha256": "ce55febbc14252d1acad56c32062565e00ee8cccdc7245b6a6c3877a6a134de7"
+  },
+  {
+    "file": "finance_meal_allowance_2026.docx",
+    "doc_type": "docx",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Meal Allowance",
+    "title": "Finance Meal Allowance 2026",
+    "sha256": "7e24c444c3f7fbef3a6a1666a28bfbc291047eec5c39849846b02061fbc27844"
+  },
+  {
+    "file": "finance_hotel_limit_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Hotel Limit",
+    "title": "Finance Hotel Limit 2026",
+    "sha256": "e521fdb8009619204fa2f7159ca0c41c8bd9428247a13f160ac957a1dfdb466b"
+  },
+  {
+    "file": "finance_high_value_2026.docx",
+    "doc_type": "docx",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "High Value Expenses",
+    "title": "Finance High Value 2026",
+    "sha256": "e1e5f85aea33b946acde9288cd01724c1583b30f9ec395f70ba6664023845a77"
+  },
+  {
+    "file": "finance_invoice_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Invoice Handling",
+    "title": "Finance Invoice 2026",
+    "sha256": "cc282ddb190fb1af30528aa30a4aa6e56c76dbfe789b8a019569ab9f35a003e5"
+  },
+  {
+    "file": "finance_reimbursement_cycle_2026.docx",
+    "doc_type": "docx",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Reimbursement Cycle",
+    "title": "Finance Reimbursement Cycle 2026",
+    "sha256": "a5aa537a17e50db9720537fa0be144e2ff3ce29b89e49f95726f3b065c986458"
+  },
+  {
+    "file": "finance_budget_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Budget Control",
+    "title": "Finance Budget 2026",
+    "sha256": "f40b3da712f60dd788c1370622713d63814c5237d2721598008e4c79244f0a1c"
+  },
+  {
+    "file": "finance_purchase_2026.docx",
+    "doc_type": "docx",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Purchase Approval",
+    "title": "Finance Purchase 2026",
+    "sha256": "b847f94c569b037a5a0cb82de5ce18a34c8dfcc9e0212109ac1ae20f8ad56f19"
+  },
+  {
+    "file": "finance_tax_invoice_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Tax Invoice",
+    "title": "Finance Tax Invoice 2026",
+    "sha256": "2146a0ca99a9495f99782ddec91df36fb136ac1b8b6e5d99f89068c4c72f73ac"
+  },
+  {
+    "file": "finance_travel_allowance_2026.docx",
+    "doc_type": "docx",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Travel Allowance",
+    "title": "Finance Travel Allowance 2026",
+    "sha256": "a996b4f885d2754dcd95b61afa8d0589c4e69278c66a58ae341aa6995fe5700d"
+  },
+  {
+    "file": "operations_travel_approval_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Travel Approval",
+    "title": "Operations Travel Approval 2026",
+    "sha256": "7938e3aa8e823f29a491ac0cc2f11a8e27ab5c333a483ee42d4b4585e34d17fa"
+  },
+  {
+    "file": "operations_hotel_booking_2026.docx",
+    "doc_type": "docx",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Hotel Booking",
+    "title": "Operations Hotel Booking 2026",
+    "sha256": "704a23ee98b00097ad6a027c18e8d6023bd414949c399fb3834003f9541b1db1"
+  },
+  {
+    "file": "operations_air_travel_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Air Travel",
+    "title": "Operations Air Travel 2026",
+    "sha256": "fa31d0bc621f5869602dc8623629988c87ba95d3c10b56a3a13e2f3276bc518b"
+  },
+  {
+    "file": "operations_visitor_access_2026.docx",
+    "doc_type": "docx",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Visitor Access",
+    "title": "Operations Visitor Access 2026",
+    "sha256": "18187c3074a0af08f4a86cb8c07a7e52d301e4f5c72af29b4ead02afaec9bb8c"
+  },
+  {
+    "file": "operations_emergency_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Emergency Procedure",
+    "title": "Operations Emergency 2026",
+    "sha256": "15cf121e264a83cfa94d9da50aaf06a5886876cf2b3fff5fb1ee610ffbe9feaf"
+  },
+  {
+    "file": "operations_facilities_2026.docx",
+    "doc_type": "docx",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Facilities Requests",
+    "title": "Operations Facilities 2026",
+    "sha256": "2fff64d0340a9b01ee859fff81eb92788d33fcd7ed7cbb4de9a88e84d04e022e"
+  },
+  {
+    "file": "operations_assets_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Asset Handling",
+    "title": "Operations Assets 2026",
+    "sha256": "a84999ac2cc32d55d91807a5f662b53c8871c78ecc04d41f27f4c31ab66976b5"
+  },
+  {
+    "file": "operations_vendor_2026.docx",
+    "doc_type": "docx",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Vendor Management",
+    "title": "Operations Vendor 2026",
+    "sha256": "0299599c47535e7b8ec5b357b87ae8ea5f7501213fda5daf5e52f38d7dc9bc8c"
+  },
+  {
+    "file": "operations_delivery_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Deliveries",
+    "title": "Operations Delivery 2026",
+    "sha256": "68ac8e1af8388dac9c19fd5c5a4341d659635a978d97c8a53d020d2d2ca8a379"
+  },
+  {
+    "file": "operations_continuity_2026.docx",
+    "doc_type": "docx",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Continuity",
+    "title": "Operations Continuity 2026",
+    "sha256": "2281ec59f64de9f39cbc7a8b543e685b52ca876ca1009ab1c2e381ca159f10b4"
+  },
+  {
+    "file": "it_mfa_2026.pdf",
+    "doc_type": "pdf",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Multi-Factor Authentication",
+    "title": "It Mfa 2026",
+    "sha256": "0c30b291408742bdf5654608f721274d043174e75e53dd189ca5165cdc193481"
+  },
+  {
+    "file": "it_laptop_security_2026.docx",
+    "doc_type": "docx",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Laptop Security",
+    "title": "It Laptop Security 2026",
+    "sha256": "8e3afb1461b0ce972354fab8c8200f2e0f0dcee9903232f6c847d0df82d5bedf"
+  },
+  {
+    "file": "it_phishing_2026.pdf",
+    "doc_type": "pdf",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Phishing",
+    "title": "It Phishing 2026",
+    "sha256": "8dcfd115bcf4d043568105b2d32ed3b420f5b641d7e5fb0dbf93a3751ef7e37d"
+  },
+  {
+    "file": "it_service_desk_2026.docx",
+    "doc_type": "docx",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Service Desk",
+    "title": "It Service Desk 2026",
+    "sha256": "aed6c2963710288f68d9c293821dddd78e8834fc5c01f6bf85a51c207cfdf4e6"
+  },
+  {
+    "file": "it_software_2026.pdf",
+    "doc_type": "pdf",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Software Installation",
+    "title": "It Software 2026",
+    "sha256": "06dc287f51c2b7f92e8e76374d10a9fb9c09b9c17acfd5d78b85f060f8afde1e"
+  },
+  {
+    "file": "it_backup_2026.docx",
+    "doc_type": "docx",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Backup",
+    "title": "It Backup 2026",
+    "sha256": "bd82059a606c224f323e8b34e68b624ef92edca563136a99271a9d2b1f562df3"
+  },
+  {
+    "file": "it_password_2026.pdf",
+    "doc_type": "pdf",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Password Standard",
+    "title": "It Password 2026",
+    "sha256": "5f6792c0915eb0c9d2a74986d38e95298a492f346623a12e9f829b7646b3eff0"
+  },
+  {
+    "file": "it_data_classification_2026.docx",
+    "doc_type": "docx",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Data Classification",
+    "title": "It Data Classification 2026",
+    "sha256": "ba5e857ed745273983cb3cbee8b4640bd4c318138eb93466df21bf58936e2a8e"
+  },
+  {
+    "file": "it_incident_response_2026.pdf",
+    "doc_type": "pdf",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Incident Response",
+    "title": "It Incident Response 2026",
+    "sha256": "3fefdbb6ebf22477c2b91b2e8eebb6ed1cf0051ec44d63b29893f262b6bb3291"
+  },
+  {
+    "file": "it_access_request_2026.docx",
+    "doc_type": "docx",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Access Requests",
+    "title": "It Access Request 2026",
+    "sha256": "b0301d2065efa5a568696a05a1e29f950abd967950f426591a7d1f20fc266b2f"
+  },
+  {
+    "file": "security_clean_desk_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Security",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Clean Desk",
+    "title": "Security Clean Desk 2026",
+    "sha256": "d009cbc6df26290a3a67d842ea5e27563655682d1fb273be8aebd8e413c62d21"
+  },
+  {
+    "file": "security_badge_2026.docx",
+    "doc_type": "docx",
+    "department": "Security",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Building Badges",
+    "title": "Security Badge 2026",
+    "sha256": "fab66195fb91acd25168407aff2ae6a20e7c00187df99cfc84cca7ed1fefd10e"
+  },
+  {
+    "file": "security_incident_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Security",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Incident Reporting",
+    "title": "Security Incident 2026",
+    "sha256": "0c1235ea902161a77daf8596a8c6b7535a49e0926ed788e7246d8f3945701269"
+  },
+  {
+    "file": "procurement_supplier_2026.docx",
+    "doc_type": "docx",
+    "department": "Procurement",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Supplier Selection",
+    "title": "Procurement Supplier 2026",
+    "sha256": "34c912d412b318d7fcc3228c36b77b5c58f8a2d1c67ca3ae9123b2145f395fd0"
+  },
+  {
+    "file": "procurement_po_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Procurement",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Purchase Orders",
+    "title": "Procurement Po 2026",
+    "sha256": "f68c38d582764878d635ef0b359f39ee4ab8cd3f2e11a0bb00029683cd07649a"
+  },
+  {
+    "file": "legal_contract_2026.docx",
+    "doc_type": "docx",
+    "department": "Legal",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "section": "Contract Review",
+    "title": "Legal Contract 2026",
+    "sha256": "877defadf41bb6095394cce38bb5a60feaef433a55cd81668aa89b52c62f28f0"
+  },
+  {
+    "file": "legal_retention_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Legal",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Record Retention",
+    "title": "Legal Retention 2026",
+    "sha256": "c35cdf6e7b64d3d7fd311e84536a07baf34192cc4dd96e7399214097b3f87d91"
+  },
+  {
+    "file": "customer_support_sla_2026.docx",
+    "doc_type": "docx",
+    "department": "CustomerSupport",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Support SLA",
+    "title": "Customer Support Sla 2026",
+    "sha256": "00d81514ff410ee1fb61f11bf793c0e6069ec1726539de722e76b58ada901352"
+  },
+  {
+    "file": "customer_refund_2026.pdf",
+    "doc_type": "pdf",
+    "department": "CustomerSupport",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Refund Handling",
+    "title": "Customer Refund 2026",
+    "sha256": "bc9f7f0f7d868d45173428f214b6eb211054b711c0bdee6773f3f0dbfe5fdb97"
+  },
+  {
+    "file": "project_change_2026.docx",
+    "doc_type": "docx",
+    "department": "Engineering",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Change Management",
+    "title": "Project Change 2026",
+    "sha256": "163c61ba15f90cd8a19114af3a226ba9643cf03a746f14aec56b46b383c212fa"
+  },
+  {
+    "file": "engineering_release_2026.pdf",
+    "doc_type": "pdf",
+    "department": "Engineering",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Release Checklist",
+    "title": "Engineering Release 2026",
+    "sha256": "c3e11fc44d8481fa989f930a53cacb7d5f5eb0e44eecfef90631f8e79186fa99"
+  },
+  {
+    "file": "training_learning_2026.docx",
+    "doc_type": "docx",
+    "department": "Learning",
+    "year": 2026,
+    "confidentiality": "public",
+    "section": "Learning Support",
+    "title": "Training Learning 2026",
+    "sha256": "c75bacc0cfb4f1ff3b2c8cfd17a59244f304b4ea95e64f15b0206a58dbd399d0"
+  },
+  {
+    "file": "travel_cost_table_2026.csv",
+    "doc_type": "csv",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Travel Cost Table",
+    "title": "Travel Cost Table 2026",
+    "sha256": "0beef73ed1c43381ab7aad2e29986895988167f9a8780abe5813b8d22eb42719"
+  },
+  {
+    "file": "expense_limits_table_2026.csv",
+    "doc_type": "csv",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Expense Limits Table",
+    "title": "Expense Limits Table 2026",
+    "sha256": "21a5e162815cc487d0d421b9881e4730b5a3cbd677a2eb3200ac93e7e402e1df"
+  },
+  {
+    "file": "department_contacts_2026.csv",
+    "doc_type": "csv",
+    "department": "Operations",
+    "year": 2026,
+    "confidentiality": "internal",
+    "section": "Department Contacts",
+    "title": "Department Contacts 2026",
+    "sha256": "b5124a1edb7ef91f5d236b22ac9ee2bb03b1744c857ad23ed4658dbc9ce83671"
+  }
+]

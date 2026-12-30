@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "Experiment": "Before: vector only",
+    "Source Hit@5": 1.0,
+    "Faithfulness_local_proxy": 1.0,
+    "AnswerRelevancy_local_proxy": 0.7387031024531024,
+    "ContextPrecision_local_proxy": 0.18,
+    "ContextRecall_local_proxy": 1.0,
+    "MeanLatency_ms": 3.6542199999530567
+  },
+  "improved": {
+    "Experiment": "After: hybrid RRF + reranker",
+    "Source Hit@5": 1.0,
+    "Faithfulness_local_proxy": 1.0,
+    "AnswerRelevancy_local_proxy": 0.7341576479076479,
+    "ContextPrecision_local_proxy": 0.18,
+    "ContextRecall_local_proxy": 1.0,
+    "MeanLatency_ms": 5.193885000016962
+  },
+  "chosen_default": "Vector only - no reranker",
+  "official_ragas_enabled": false,
+  "official_ragas_status": "not_run"
+}

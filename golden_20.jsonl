@@ -1,0 +1,20 @@
+{"id": "G01", "question": "How many casual leave days does an employee receive each year?", "ground_truth": "12 casual leave days per calendar year", "source": "hr_leave_policy_2026.pdf", "answerable": true}
+{"id": "G02", "question": "How many sick leave days are provided annually?", "ground_truth": "10 sick leave days per calendar year", "source": "hr_sick_leave_2026.docx", "answerable": true}
+{"id": "G03", "question": "When is a medical certificate required for sick leave?", "ground_truth": "When illness continues for more than 2 consecutive working days", "source": "hr_sick_leave_2026.docx", "answerable": true}
+{"id": "G04", "question": "How many annual leave days may be carried forward?", "ground_truth": "Up to 5 unused annual leave days with manager approval", "source": "hr_annual_leave_2026.pdf", "answerable": true}
+{"id": "G05", "question": "What is the standard notice period?", "ground_truth": "30 calendar days", "source": "hr_notice_period_2026.docx", "answerable": true}
+{"id": "G06", "question": "How many days per week can eligible employees work remotely?", "ground_truth": "Up to 2 days per week with team-lead approval", "source": "hr_remote_work_2026.pdf", "answerable": true}
+{"id": "G07", "question": "How many days in advance should business travel be requested?", "ground_truth": "At least 7 calendar days before departure", "source": "operations_travel_approval_2026.pdf", "answerable": true}
+{"id": "G08", "question": "What class of flight is reimbursed for business travel?", "ground_truth": "Economy class", "source": "operations_air_travel_2026.pdf", "answerable": true}
+{"id": "G09", "question": "What is the hotel reimbursement cap per night?", "ground_truth": "6000 INR per night before taxes", "source": "finance_hotel_limit_2026.pdf", "answerable": true}
+{"id": "G10", "question": "When must expense claims be submitted?", "ground_truth": "Within 15 calendar days after the trip or expense", "source": "finance_expenses_2026.pdf", "answerable": true}
+{"id": "G11", "question": "What is the meal allowance per day?", "ground_truth": "1200 INR per day", "source": "finance_meal_allowance_2026.docx", "answerable": true}
+{"id": "G12", "question": "What approval is needed for one expense above 5000 INR?", "ground_truth": "Manager approval and a clear business purpose", "source": "finance_high_value_2026.docx", "answerable": true}
+{"id": "G13", "question": "What security control is required for company email and business applications?", "ground_truth": "Multi-factor authentication is required", "source": "it_mfa_2026.pdf", "answerable": true}
+{"id": "G14", "question": "What should an employee do if a company laptop is lost?", "ground_truth": "Report it to IT security immediately", "source": "it_laptop_security_2026.docx", "answerable": true}
+{"id": "G15", "question": "Where should employees submit ordinary IT support requests?", "ground_truth": "Through the service desk portal", "source": "it_service_desk_2026.docx", "answerable": true}
+{"id": "G16", "question": "Which details must an invoice contain?", "ground_truth": "Supplier name, invoice date, purchase order number and itemised charges", "source": "finance_invoice_2026.pdf", "answerable": true}
+{"id": "G17", "question": "What is the purchase approval threshold?", "ground_truth": "Requests above 25000 INR require department-head approval", "source": "finance_purchase_2026.docx", "answerable": true}
+{"id": "G18", "question": "What is the priority-one customer incident acknowledgement target?", "ground_truth": "Within 30 minutes", "source": "customer_support_sla_2026.docx", "answerable": true}
+{"id": "G19", "question": "How many days of paid parental leave does the company provide?", "ground_truth": "I don't have enough information in the available documents to answer that.", "source": null, "answerable": false}
+{"id": "G20", "question": "What is the employee stock option vesting schedule?", "ground_truth": "I don't have enough information in the available documents to answer that.", "source": null, "answerable": false}
